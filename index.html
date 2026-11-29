@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aditya Ranjan — Data Analyst | SQL, Excel, Power BI, Tableau, Python, Databricks</title>
-<meta name="description" content="Data analyst portfolio by Aditya Ranjan — SQL, Excel, Python, Databricks, Alteryx, Power BI, Tableau and Snowflake. Case studies in CDD risk decisioning, payment fraud controls, data-quality automation, FDA drug shortages, retail revenue &amp; retention, loan default risk, and inventory demand &amp; supply. Based in Noida, open to relocation, available immediately.">
+<meta name="description" content="Data analyst portfolio by Aditya Ranjan — SQL, Excel, Python, Databricks, Alteryx, Power BI, Tableau and Snowflake. Case studies in CDD risk decisioning, payment fraud controls, data-quality automation, sales and margin analytics, last-mile delivery operations, finance chargeback controls, FDA drug shortages, retail revenue &amp; retention, loan default risk, and inventory demand &amp; supply. Based in Noida, open to relocation, available immediately.">
 <meta name="author" content="Aditya Ranjan">
 <meta property="og:title" content="Aditya Ranjan — Data Analyst Portfolio">
-<meta property="og:description" content="Seven data problems worked end to end: CDD risk decisioning, payment fraud controls, data-quality automation, FDA drug shortages, retail revenue &amp; retention, loan default risk, and inventory demand &amp; supply.">
+<meta property="og:description" content="Ten data problems worked end to end: CDD risk decisioning, payment fraud controls, data-quality automation, sales and margin for a COO office, last-mile delivery operations, finance chargeback controls, FDA drug shortages, retail revenue &amp; retention, loan default risk, and inventory demand &amp; supply.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +27,9 @@
     --sage:#9cc48a;
     --violet:#a99be0;
     --sky:#7fbfe0;
+    --copper:#d9925f;
+    --lime:#b5c95a;
+    --orchid:#d38fc6;
     --maxw:960px;
   }
   *{box-sizing:border-box;}
@@ -69,6 +72,8 @@
   @media(min-width:1000px) and (max-width:1199px){ .navlinks{gap:12px; font-size:0.82rem;} }
   @media(min-width:1200px) and (max-width:1399px){ .navlinks{gap:16px; font-size:0.88rem;} }
   .wordmark{white-space:nowrap; margin-right:24px;}
+  .navlinks{min-width:0; overflow-x:auto; scrollbar-width:none;}
+  .navlinks::-webkit-scrollbar{display:none;}
 
   /* Hero */
   .hero{padding:76px 24px 40px;}
@@ -137,6 +142,9 @@
   .project--sage{--accent:var(--sage);}
   .project--violet{--accent:var(--violet);}
   .project--sky{--accent:var(--sky);}
+  .project--copper{--accent:var(--copper);}
+  .project--lime{--accent:var(--lime);}
+  .project--orchid{--accent:var(--orchid);}
   .project-inner{max-width:var(--maxw); margin:0 auto; padding:56px 24px;}
   .project-eyebrow{color:var(--accent); font-size:0.88rem; font-weight:500; margin:0 0 10px;}
   .project h2{margin-bottom:14px;}
@@ -180,7 +188,9 @@
   /* Compare */
   .compare-hint{color:var(--muted); font-size:0.92rem; margin-bottom:24px;}
   .table-scroll{overflow-x:auto; border:1px solid var(--hairline); border-radius:6px;}
-  table.matrix{border-collapse:collapse; width:100%; min-width:560px; font-size:0.92rem;}
+  table.matrix{border-collapse:collapse; width:100%; min-width:1080px; font-size:0.9rem;}
+  table.matrix td:first-child{min-width:230px;}
+  table.matrix th, table.matrix td{padding:10px 12px;}
   table.matrix th, table.matrix td{padding:12px 16px; text-align:left; border-bottom:1px solid var(--hairline);}
   table.matrix thead th{
     font-family:'Space Grotesk',sans-serif; font-weight:500; color:var(--muted); font-size:0.85rem;
@@ -255,13 +265,13 @@
     <div class="wordmark">Aditya Ranjan</div>
     <nav class="navlinks">
       <a href="#about">About</a>
-      <a href="#cdd">CDD risk</a>
-      <a href="#fraud">Fraud controls</a>
+      <a href="#cdd">CDD</a>
+      <a href="#fraud">Fraud</a>
       <a href="#dq">Data quality</a>
-      <a href="#fda">Drug shortages</a>
-      <a href="#customer">Retail revenue</a>
-      <a href="#loan">Loan risk</a>
-      <a href="#inventory">Inventory</a>
+      <a href="#sales">Sales</a>
+      <a href="#lastmile">Last-mile</a>
+      <a href="#chargeback">Chargeback</a>
+      <a href="#customer">Retail</a>
       <a href="#compare">Compare</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -272,12 +282,12 @@
 
   <section class="hero wrap" id="top">
     <p class="kicker">Data analyst portfolio</p>
-    <h1>Seven data problems,<br>worked end to end.</h1>
-    <p class="lede">I'm a data analyst who works across the full pipeline — raw files and SQL at one end, a dashboard someone actually opens at the other. <span class="muted-inline">SQL, PostgreSQL, Excel, Python, Databricks, Snowflake, Alteryx, Power BI and Tableau, applied to customer due diligence, payment fraud controls, data-quality automation, drug shortages, retail revenue, lending risk, and inventory data.</span></p>
+    <h1>Ten data problems,<br>worked end to end.</h1>
+    <p class="lede">I'm a data analyst who works across the full pipeline — raw files and SQL at one end, a dashboard someone actually opens at the other. <span class="muted-inline">SQL, PostgreSQL, Excel, Python, Databricks, Snowflake, Alteryx, Power BI and Tableau, applied to customer due diligence, payment fraud controls, data-quality automation, sales and plant margins, last-mile delivery, finance chargebacks, drug shortages, retail revenue, lending risk, and inventory data.</span></p>
     <p class="availability"><span class="open-dot"></span>Noida, India · Open to relocation · Available to join immediately</p>
     <div class="cta-row">
       <a href="#cdd" class="btn primary">View the projects</a>
-      <a href="Aditya_Ranjan_Data_Analyst.pdf?v=2026-11-07" class="btn" target="_blank" rel="noopener">Download resume</a>
+      <a href="Aditya_Ranjan_Data_Analyst.pdf?v=2026-11-29" class="btn" target="_blank" rel="noopener">Download resume</a>
       <a href="https://github.com/beingbrute" class="btn" target="_blank" rel="noopener">GitHub profile</a>
     </div>
 
@@ -306,9 +316,9 @@
       <div class="about-bio">
         <h2>Curious by nature. Analytical by training.</h2>
         <p>I graduated with a B.Tech in Computer Science in 2023 and I'm building my career in data analytics. I like connecting the technical work — cleaning data, writing queries, building models — to the actual business question it needs to answer.</p>
-        <p>I currently hold a contract role at Innodata evaluating AI-generated dashboards, charts and reports for accuracy — which has made me considerably more careful about the details in my own work.</p>
+        <p>I currently hold a freelance role at Innodata, evaluating AI-generated dashboards, charts and reports against their data and annotating image, video, audio and text for AI training — which has made me considerably more careful about the details in my own work.</p>
         <p>I'm HackerRank certified in SQL (Advanced), Python (Basic) and R (Intermediate), with 5-star Gold badges in SQL and Python — <a href="https://www.hackerrank.com/profile/adityaranjann1" target="_blank" rel="noopener" style="color:var(--teal);border-bottom:1px solid transparent">verify on HackerRank</a>.</p>
-        <p>I'm looking for a Data Analyst, BI Analyst, Tableau or Power BI Developer, CDD / KYC analytics, or risk and data-assurance analytics role where I can contribute with SQL, Python, Excel, Tableau, Power BI and reporting that people actually use.</p>
+        <p>I'm looking for a Data Analyst, Business or Operations Analyst, BI Analyst, MIS and reporting, Tableau or Power BI Developer, CDD / KYC analytics, or risk and data-assurance analytics role where I can contribute with SQL, Python, Excel, Tableau, Power BI and reporting that people actually use.</p>
         <a href="https://github.com/beingbrute" class="about-link" target="_blank" rel="noopener">Explore my GitHub</a>
         <div class="open-badge"><span class="open-dot"></span>Open to full-time and contract roles · Immediate joiner</div>
       </div>
@@ -341,7 +351,7 @@
   <section class="wrap" id="skills">
     <div class="section-head">
       <h2>What I work with</h2>
-      <p class="section-sub">Pulled straight from the tools actually used across the seven projects below — nothing listed here that isn't demonstrated in a repo.</p>
+      <p class="section-sub">Pulled straight from the tools actually used across the ten projects below — nothing listed here that isn't demonstrated in a repo.</p>
     </div>
     <div class="skills-groups">
       <div class="skill-group">
@@ -364,7 +374,9 @@
           <span class="chip">Tableau (LOD expressions, data blending)</span>
           <span class="chip">Tableau Cloud (publishing &amp; permissions)</span>
           <span class="chip">Power Query</span>
-          <span class="chip">Excel (PivotTables, XLOOKUP, scoring models)</span>
+          <span class="chip">Excel (PivotTables, XLOOKUP, SUMIFS, scoring models)</span>
+          <span class="chip">Excel VBA macros</span>
+          <span class="chip">Google Apps Script</span>
           <span class="chip">Google Sheets (QUERY, FILTER, pivot tables)</span>
           <span class="chip">PowerPoint</span>
           <span class="chip">Alteryx Designer</span>
@@ -406,6 +418,10 @@
           <span class="chip">Point-in-time FATF country risk</span>
           <span class="chip">Time-based model validation &amp; calibration</span>
           <span class="chip">PSI drift &amp; performance monitoring</span>
+          <span class="chip">Price-volume-mix margin bridge</span>
+          <span class="chip">Business cases &amp; sensitivity (Excel)</span>
+          <span class="chip">Month-end close, journals &amp; reconciliation</span>
+          <span class="chip">Workforce sizing &amp; idle-time analysis</span>
         </div>
       </div>
     </div>
@@ -582,6 +598,168 @@
           <a href="https://github.com/beingbrute/Business-Data-Quality-Automation" target="_blank" rel="noopener">View repository</a> · also see the
           <a href="https://github.com/beingbrute/Business-Data-Quality-Automation/blob/main/docs/test_plan.md" target="_blank" rel="noopener">test plan</a> and
           <a href="https://github.com/beingbrute/Business-Data-Quality-Automation/blob/main/docs/sample_report.xlsx" target="_blank" rel="noopener">sample exception report</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT: Sales, Margin & Plant Cost Analytics -->
+  <section class="project project--copper" id="sales">
+    <div class="project-inner">
+      <p class="project-eyebrow">Business &amp; operations analytics · PostgreSQL, Python, Excel, Power BI, PowerPoint, local GenAI</p>
+      <h2>Sales, Margin &amp; Plant Cost Analytics</h2>
+      <p class="project-problem">For the COO's office of a consumer electricals maker (fans, wires, water heaters, stabilisers), I asked what moved sales and margin over the year, what each plant line really cost against standard, where the supply chain lost money, and what to do about it. The company and its SAP-style data are synthetic, with nine business problems planted as an answer key.</p>
+
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-num mono">₹2,590.6 cr</div><div class="kpi-label">Net sales analysed from 156,494 cleaned billing lines (SAP-style extracts)</div></div>
+        <div class="kpi"><div class="kpi-num mono">20.1% → 8.0%</div><div class="kpi-label">Wire gross margin as copper rose; recovered after the October price increase</div></div>
+        <div class="kpi"><div class="kpi-num mono">₹2.61 vs 5.27 cr</div><div class="kpi-label">Annual cost of the recommended supply option against doing nothing</div></div>
+        <div class="kpi"><div class="kpi-num mono">34</div><div class="kpi-label">pytest tests, including an independent pandas recalculation of the SQL views</div></div>
+      </div>
+
+      <div class="shot-grid">
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/raw/main/images/powerbi_sales_margin.png" alt="Power BI sales and margin page with net sales, gross margin and contribution by month and category" loading="lazy"></div>
+          <figcaption>Power BI — sales and margin</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/raw/main/images/powerbi_margin_bridge.png" alt="Power BI waterfall splitting the October wire margin change into volume, mix, price, cost and returns" loading="lazy"></div>
+          <figcaption>Margin bridge — October wires, price +₹781.1 lakh</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/raw/main/images/powerbi_plants_supply.png" alt="Power BI page with plant line cost against standard, utilisation, fill rate and returns" loading="lazy"></div>
+          <figcaption>Plants &amp; supply chain — cost against standard</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/raw/main/images/excel_business_case.png" alt="Excel business case comparing three supply options with payback and a sensitivity table" loading="lazy"></div>
+          <figcaption>Excel business case — three options, live formulas</figcaption>
+        </figure>
+      </div>
+
+      <div class="demonstrates">
+        <h3>What this shows</h3>
+        <ul>
+          <li>Cleaned SAP-style extracts (billing, production orders, standard costs, stock transfers, ledger) with five logged rules and built PostgreSQL views for sales, gross and contribution margin, plant cost, freight, fill rate and stock, each metric defined once.</li>
+          <li>Split each month's margin change into volume, mix, price, cost and returns effects that add up exactly: traced the wire margin fall to copper (+18% July–September) and found ₹5.19 crore of East discounts above policy.</li>
+          <li>Sized a North water-heater shortfall (15,812 units, ₹4.22 crore of margin plus ₹1.09 crore of extra freight) and built an Excel business case with 248 live formulas: the recommended option costs ₹2.61 crore a year against ₹5.27 crore, with about a one-year payback.</li>
+          <li>Reconciled billing to the ledger every month and explained a ₹30.63 crore December–January cut-off; the monthly review pack is built only when the month reconciles. Tagged 1,200 sales field notes with a local LLM (99.2% against the answer key, 39 of 40 in a hand check) and compared the findings with FY26 results of listed electricals companies.</li>
+        </ul>
+      </div>
+
+      <div class="project-footer">
+        <div class="tool-tags">
+          <span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">pytest</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">PowerPoint</span><span class="chip">Ollama</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics" target="_blank" rel="noopener">View repository</a> · also see the <a href="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/blob/main/deck/orvane_fy26_leadership_review.pdf" target="_blank" rel="noopener">leadership deck</a>, <a href="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/blob/main/docs/adhoc_log.md" target="_blank" rel="noopener">ad hoc analysis log</a> and <a href="https://github.com/beingbrute/Sales-Margin-Plant-Cost-Analytics/blob/main/docs/market_brief.md" target="_blank" rel="noopener">market brief</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT: Last-Mile Delivery Operations & Cost Analytics -->
+  <section class="project project--lime" id="lastmile">
+    <div class="project-inner">
+      <p class="project-eyebrow">Operations &amp; cost analytics · PostgreSQL, Python, Excel, Power BI, Google Sheets, Apps Script</p>
+      <h2>Last-Mile Delivery Operations &amp; Cost Analytics</h2>
+      <p class="project-problem">For a fictional furniture and appliance rental company delivering in Noida, Gurugram and Bengaluru (January to June 2025), I asked how delivery performs and why tasks run late, what a delivery costs and what moved it, whether vendors bill what they should, and whether to run own vans or a 3PL. The data is synthetic, with planted problems kept as an answer key.</p>
+
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-num mono">91.5%</div><div class="kpi-label">On-time across 49,852 completed tasks</div></div>
+        <div class="kpi"><div class="kpi-num mono">₹367</div><div class="kpi-label">Cost per completed task (₹1.83 crore in total)</div></div>
+        <div class="kpi"><div class="kpi-num mono">₹5.98 lakh</div><div class="kpi-label">Vendor overbilling found in 8 findings</div></div>
+        <div class="kpi"><div class="kpi-num mono">−11.2%</div><div class="kpi-label">Km per task in the Noida route pilot against a Gurugram control</div></div>
+      </div>
+
+      <div class="shot-grid">
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics/raw/main/docs/screenshots/powerbi_daily_operations.png" alt="Power BI daily operations page with on-time rate, failed attempts and cancellations by city and day" loading="lazy"></div>
+          <figcaption>Power BI — daily operations</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics/raw/main/docs/screenshots/powerbi_monthly_cost.png" alt="Power BI monthly cost page splitting cost per task changes into volume and rate effects" loading="lazy"></div>
+          <figcaption>Monthly cost — volume and rate effects</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics/raw/main/docs/screenshots/gsheets_weekly_mis.png" alt="Google Sheets weekly MIS refreshed by an Apps Script trigger" loading="lazy"></div>
+          <figcaption>Google Sheets weekly MIS — refreshed every Monday</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics/raw/main/docs/screenshots/excel_fleet_economics.png" alt="Excel fleet economics sheet comparing own vans with a 3PL by city" loading="lazy"></div>
+          <figcaption>Excel cost model — own vans vs 3PL</figcaption>
+        </figure>
+      </div>
+
+      <div class="demonstrates">
+        <h3>What this shows</h3>
+        <ul>
+          <li>Traced a February fall in on-time delivery (74.7% in Noida, 78.5% in Gurugram) to stock-outs at the NCR warehouse: 786 tasks left after their slot had started and 130 orders were cancelled as out of stock.</li>
+          <li>Split month-on-month cost per task into volume and rate effects: May's rise to ₹423–441 was a rate problem, because the loader vendor billed May twice (₹4.65 lakh). Vendor checks A01–A05 found ₹5,98,348 overbilled in 8 findings.</li>
+          <li>Found Gurugram ran 9 riders in April–May where 6 were needed (27–29% idle time): 9 was right for September, so they were hired about four months early. An Excel cost model with 292 formulas shows an own van is cheaper per trip than the 3PL in every city (₹772–857 vs ₹917–973).</li>
+          <li>Built a weekly Google Sheets MIS refreshed every Monday by an Apps Script trigger, a Power BI report with a checks page, and 38 pytest tests against the answer key.</li>
+        </ul>
+      </div>
+
+      <div class="project-footer">
+        <div class="tool-tags">
+          <span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">pytest</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Google Sheets</span><span class="chip">Apps Script</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics" target="_blank" rel="noopener">View repository</a> · also see the <a href="https://github.com/beingbrute/Last-Mile-Delivery-Ops-Cost-Analytics/blob/main/docs/leadership_review.md" target="_blank" rel="noopener">leadership review</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT: Enterprise Cost Allocation, Chargeback Controls & BI Reporting -->
+  <section class="project project--orchid" id="chargeback">
+    <div class="project-inner">
+      <p class="project-eyebrow">Finance operations &amp; controls · PostgreSQL, Python, Excel (Power Query, PivotTables), Power BI</p>
+      <h2>Enterprise Cost Allocation, Chargeback Controls &amp; BI Reporting</h2>
+      <p class="project-problem">A finance team pays for shared services centrally and charges them back to business units every month. I built that process for a fictional company for a full year: files arrive, are validated, allocated to 61 cost centres, posted as balanced journals, reconciled and closed with controls, plus a review of employee expense claims against a written policy. All data is synthetic.</p>
+
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-num mono">$7.63M</div><div class="kpi-label">Shared cost charged back in full, exact to the cent</div></div>
+        <div class="kpi"><div class="kpi-num mono">98</div><div class="kpi-label">Journals posted, all balanced; re-running a month posts nothing new</div></div>
+        <div class="kpi"><div class="kpi-num mono">490 / 491</div><div class="kpi-label">Reconciliation checks passed; the one failure is the planted cut-off</div></div>
+        <div class="kpi"><div class="kpi-num mono">43</div><div class="kpi-label">pytest tests, each run in a transaction that is rolled back</div></div>
+      </div>
+
+      <div class="shot-grid">
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/raw/main/screenshots/powerbi_overview.png" alt="Power BI overview with cost, chargeback, allocated-by-close percentage, controls and escalations" loading="lazy"></div>
+          <figcaption>Power BI — overview</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/raw/main/screenshots/powerbi_allocation_variance.png" alt="Power BI page with chargeback by business unit and month and month-on-month change" loading="lazy"></div>
+          <figcaption>Allocation &amp; variance by business unit</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/raw/main/screenshots/excel_chargeback_by_bu.png" alt="Excel PivotTable of chargeback by business unit and month with a cost-pool filter" loading="lazy"></div>
+          <figcaption>Excel PivotTable — chargeback by business unit</figcaption>
+        </figure>
+        <figure>
+          <div class="shot-frame"><img src="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/raw/main/screenshots/excel_r09_reconciliation.png" alt="Excel sheet recalculating 18 SQL control totals with SUMIFS, COUNTIFS, SUMPRODUCT and XLOOKUP" loading="lazy"></div>
+          <figcaption>Excel R09 — 18 SQL control totals, all matching</figcaption>
+        </figure>
+      </div>
+
+      <div class="demonstrates">
+        <h3>What this shows</h3>
+        <ul>
+          <li>Validation checks V01–V09 open an exception with an owner, a due date and the amount at risk, and block the pool: missing data is never treated as zero. A February file whose total did not match its control total ($171,880 at risk) was escalated at once and fixed before posting.</li>
+          <li>Allocated each pool with exact decimals and the largest-remainder method, so allocations add back to cost to the cent. Corrections after posting create a reversal and a replacement journal instead of changing history.</li>
+          <li>Built an Excel control workpaper with Power Query: 18 SQL control totals recalculated with SUMIFS, COUNTIFS, SUMPRODUCT and XLOOKUP (all matching), a PivotTable of chargeback by business unit and month, and an exceptions tracker with conditional formatting.</li>
+          <li>Reviewed 484 expense claims against a two-version travel policy (checks P01–P10): 15 cases, $2,254 disallowed and $2,164 recovered. Four look-alike claims that were within policy correctly raised no case.</li>
+        </ul>
+      </div>
+
+      <div class="project-footer">
+        <div class="tool-tags">
+          <span class="chip">PostgreSQL</span><span class="chip">PL/pgSQL</span><span class="chip">Python</span><span class="chip">pytest</span><span class="chip">Excel</span><span class="chip">Power Query</span><span class="chip">PivotTables</span><span class="chip">Power BI</span><span class="chip">DAX</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback" target="_blank" rel="noopener">View repository</a> · also see the <a href="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/blob/main/docs/month_end_sop.md" target="_blank" rel="noopener">month-end SOP</a>, <a href="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/blob/main/docs/management_summary.md" target="_blank" rel="noopener">management summary</a> and <a href="https://github.com/beingbrute/Enterprise-Cost-Allocation-Chargeback/blob/main/docs/expense_policy.md" target="_blank" rel="noopener">expense policy</a>.
         </div>
       </div>
     </div>
@@ -831,7 +1009,7 @@
   <section class="wrap" id="compare">
     <div class="section-head">
       <h2>Compare the work</h2>
-      <p class="section-sub">The same skill set applied seven different ways — a tested CDD decisioning and model-monitoring pipeline, a cloud risk-and-controls pipeline, an automated data-quality check, a PostgreSQL database built around public health data, cloud warehousing plus Tableau, the Microsoft BI stack, and a migration bridging both.</p>
+      <p class="section-sub">The same skill set applied ten different ways — a tested CDD decisioning and model-monitoring pipeline, a cloud risk-and-controls pipeline, an automated data-quality check, a COO-office margin and plant-cost analysis, a last-mile operations and cost review, a month-end chargeback process with controls, a PostgreSQL database built around public health data, cloud warehousing plus Tableau, the Microsoft BI stack, and a migration bridging both.</p>
     </div>
     <p class="compare-hint">Click a project name to isolate what it actually used.</p>
 
@@ -843,6 +1021,9 @@
             <th class="center" data-key="k">CDD Risk</th>
             <th class="center" data-key="f">Fraud Controls</th>
             <th class="center" data-key="q">Data Quality Automation</th>
+            <th class="center" data-key="s">Sales &amp; Margin</th>
+            <th class="center" data-key="m">Last-Mile Ops</th>
+            <th class="center" data-key="e">Chargeback</th>
             <th class="center" data-key="d">Drug Shortages</th>
             <th class="center" data-key="c">Revenue &amp; Retention</th>
             <th class="center" data-key="l">Loan Default Risk</th>
@@ -850,31 +1031,35 @@
           </tr>
         </thead>
         <tbody>
-          <tr data-k="1" data-f="1" data-q="1" data-d="1" data-c="1" data-l="0" data-i="0"><td>Python &amp; Pandas</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="1" data-q="0" data-d="1" data-c="1" data-l="0" data-i="1"><td>SQL (Databricks / Snowflake / SQL Server / MySQL / PostgreSQL)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
-          <tr data-k="1" data-f="1" data-q="0" data-d="0" data-c="0" data-l="1" data-i="1"><td>Power BI &amp; DAX</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="0" data-l="1" data-i="0"><td>Power BI row-level security &amp; star schema</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="1" data-l="0" data-i="0"><td>Tableau</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="1" data-l="0" data-i="0"><td>Tableau LOD expressions &amp; data blending</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="1" data-l="0" data-i="0"><td>Tableau Cloud publishing &amp; permissions</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="1" data-l="0" data-i="0"><td>Cloud data warehousing (layered / medallion)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="0" data-l="0" data-i="1"><td>Database migration</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-c="1" data-l="0" data-i="0"><td>Local GenAI / LLM classification &amp; extraction</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="1" data-l="0" data-i="0"><td>RFM &amp; cohort retention analysis</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-c="0" data-l="0" data-i="1"><td>Data-quality remediation (simulated production)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Excel workpaper</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Databricks &amp; PySpark</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Alteryx</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="1" data-q="1" data-d="0" data-c="0" data-l="0" data-i="0"><td>Control testing &amp; data assurance</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="1" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Machine learning (scikit-learn)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Time-series forecasting</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-c="0" data-l="0" data-i="0"><td>PostgreSQL design, roles, backup &amp; audit trail</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-c="0" data-l="0" data-i="0"><td>Google Sheets analysis &amp; Excel scoring model</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-c="0" data-l="0" data-i="0"><td>Hypothesis testing</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="0" data-q="1" data-d="0" data-c="0" data-l="0" data-i="0"><td>Automated testing (pytest) &amp; CI (GitHub Actions)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="0" data-f="0" data-q="1" data-d="0" data-c="0" data-l="0" data-i="0"><td>Workflow automation (Power Automate Desktop, Task Scheduler)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="0" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Rules mapped to regulation (UK MLR 2017, FATF lists)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
-          <tr data-k="1" data-f="0" data-q="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Model validation, drift &amp; performance monitoring</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="1" data-q="1" data-d="1" data-s="1" data-m="1" data-e="1" data-c="1" data-l="0" data-i="0"><td>Python &amp; Pandas</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="1" data-q="0" data-d="1" data-s="1" data-m="1" data-e="1" data-c="1" data-l="0" data-i="1"><td>SQL (Databricks / Snowflake / SQL Server / MySQL / PostgreSQL)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
+          <tr data-k="1" data-f="1" data-q="0" data-d="0" data-s="1" data-m="1" data-e="1" data-c="0" data-l="1" data-i="1"><td>Power BI &amp; DAX</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="1" data-i="0"><td>Power BI row-level security &amp; star schema</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>Tableau</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>Tableau LOD expressions &amp; data blending</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>Tableau Cloud publishing &amp; permissions</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>Cloud data warehousing (layered / medallion)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="1"><td>Database migration</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-s="1" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>Local GenAI / LLM classification &amp; extraction</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="1" data-l="0" data-i="0"><td>RFM &amp; cohort retention analysis</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="1"><td>Data-quality remediation (simulated production)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="1" data-m="1" data-e="1" data-c="0" data-l="0" data-i="0"><td>Excel workpaper</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Databricks &amp; PySpark</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Alteryx</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="1" data-q="1" data-d="0" data-s="1" data-m="1" data-e="1" data-c="0" data-l="0" data-i="0"><td>Control testing &amp; data assurance</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Machine learning (scikit-learn)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="1" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Time-series forecasting</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>PostgreSQL design, roles, backup &amp; audit trail</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-s="0" data-m="1" data-e="0" data-c="0" data-l="0" data-i="0"><td>Google Sheets analysis &amp; Excel scoring model</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-d="1" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Hypothesis testing</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="0" data-q="1" data-d="0" data-s="1" data-m="1" data-e="1" data-c="0" data-l="0" data-i="0"><td>Automated testing (pytest) &amp; CI (GitHub Actions)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="1" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Workflow automation (Power Automate Desktop, Task Scheduler)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Rules mapped to regulation (UK MLR 2017, FATF lists)</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="1" data-f="0" data-q="0" data-d="0" data-s="0" data-m="0" data-e="0" data-c="0" data-l="0" data-i="0"><td>Model validation, drift &amp; performance monitoring</td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-s="1" data-m="1" data-e="1" data-d="0" data-c="0" data-l="0" data-i="0"><td>Margin &amp; cost variance analysis (price, volume, rate)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-s="1" data-m="1" data-e="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Business case &amp; scenario modelling (Excel)</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="0" data-s="1" data-m="0" data-e="1" data-d="0" data-c="0" data-l="0" data-i="0"><td>Month-end close, journals &amp; ledger reconciliation</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
+          <tr data-k="0" data-f="0" data-q="1" data-s="0" data-m="1" data-e="0" data-d="0" data-c="0" data-l="0" data-i="0"><td>Excel VBA &amp; Google Apps Script automation</td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="tick">✓</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td><td class="center"><span class="dash">—</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -910,6 +1095,27 @@
               <td>Synthetic CRM data · 514 accounts, 1,505 opportunities, 90 planted errors</td>
               <td>Python + Power Automate + Task Scheduler</td>
               <td>All 90 planted errors found with nothing else flagged; runs daily and files an Excel exception report</td>
+            </tr>
+            <tr>
+              <td>Sales, Margin &amp; Plant Cost</td>
+              <td>What moved margin, what each plant line really cost, and where the supply chain lost money?</td>
+              <td>Synthetic SAP-style extracts · 156,494 billing lines, 3 plants, 4 warehouses</td>
+              <td>PostgreSQL + Excel + Power BI</td>
+              <td>Copper cut wire margin from 20.1% to 8.0%; recommended supply option costs ₹2.61 crore a year against ₹5.27 crore</td>
+            </tr>
+            <tr>
+              <td>Last-Mile Delivery Ops</td>
+              <td>Why do deliveries run late, what does a delivery cost, and are vendors billing correctly?</td>
+              <td>Synthetic operations data · 49,852 completed tasks, 3 cities, Jan–Jun 2025</td>
+              <td>PostgreSQL + Power BI + Google Sheets</td>
+              <td>February delays traced to warehouse stock-outs; ₹5.98 lakh vendor overbilling found</td>
+            </tr>
+            <tr>
+              <td>Cost Allocation &amp; Chargeback</td>
+              <td>Can shared costs be charged back each month exactly, with controls a finance team can rely on?</td>
+              <td>Synthetic finance data · 61 cost centres, 12 months, 484 expense claims</td>
+              <td>PostgreSQL + Excel + Power BI</td>
+              <td>$7.63M charged back to the cent; 98 balanced journals; 490 of 491 reconciliation checks passed</td>
             </tr>
             <tr>
               <td>FDA Drug Shortages</td>
@@ -950,13 +1156,13 @@
 <footer id="contact">
   <div class="footer-inner">
     <h2>Get in touch</h2>
-    <p class="footer-sub">Open to Data Analyst, BI Analyst, Power BI Developer, Tableau Developer, Data Quality, CDD / KYC analytics, and risk &amp; data-assurance analytics roles. Based in Noida, open to relocation, available to join immediately. The seven repositories above are public — clone them, open the dashboards, or check the SQL directly.</p>
+    <p class="footer-sub">Open to Data Analyst, Business or Operations Analyst, MIS and HR reporting, BI Analyst, Power BI Developer, Tableau Developer, Data Quality, CDD / KYC analytics, and risk &amp; data-assurance analytics roles. Based in Noida, open to relocation, available to join immediately. The ten repositories above are public — clone them, open the dashboards, or check the SQL directly.</p>
     <div class="contact-row">
       <a href="mailto:adityaranjan17302215@gmail.com" class="btn primary">adityaranjan17302215@gmail.com</a>
       <a href="tel:+918299744947" class="btn">+91 82997 44947</a>
       <a href="https://www.linkedin.com/in/aditya-ranjan-data" class="btn" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/beingbrute" class="btn" target="_blank" rel="noopener">GitHub</a>
-      <a href="Aditya_Ranjan_Data_Analyst.pdf?v=2026-11-07" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a href="Aditya_Ranjan_Data_Analyst.pdf?v=2026-11-29" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>
     </div>
     <p class="copyright">Aditya Ranjan — Data Analyst · SQL, Excel, Power BI, Python, Tableau &amp; Databricks · Noida, India</p>
   </div>

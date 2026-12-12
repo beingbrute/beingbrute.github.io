@@ -2,6 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Google Analytics (GA4). Visit the site once with ?notrack to stop counting your own visits on that browser; ?track turns it back on. -->
+<script>
+  (function () {
+    var q = location.search;
+    try {
+      if (q.indexOf('notrack') !== -1) localStorage.setItem('ga_optout', '1');
+      if (q.indexOf('track=on') !== -1 || /[?&]track(&|$)/.test(q)) localStorage.removeItem('ga_optout');
+      if (localStorage.getItem('ga_optout') === '1') window['ga-disable-G-Q0R9SYLCZ9'] = true;
+    } catch (e) {}
+  })();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q0R9SYLCZ9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q0R9SYLCZ9');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aditya Ranjan — Data Analyst | SQL, Excel, Power BI, Tableau, Python, Databricks</title>
 <meta name="description" content="Data analyst portfolio by Aditya Ranjan — SQL, Excel, Python, Databricks, Alteryx, Power BI, Tableau and Snowflake. Case studies in CDD risk decisioning, payment fraud controls, data-quality automation, sales and margin analytics, last-mile delivery operations, finance chargeback controls, FDA drug shortages, retail revenue &amp; retention, loan default risk, and inventory demand &amp; supply. Based in Noida, open to relocation, available immediately.">
@@ -1164,7 +1182,7 @@
       <a href="https://github.com/beingbrute" class="btn" target="_blank" rel="noopener">GitHub</a>
       <a href="Aditya_Ranjan_Data_Analyst.pdf?v=2026-11-29" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>
     </div>
-    <p class="copyright">Aditya Ranjan — Data Analyst · SQL, Excel, Power BI, Python, Tableau &amp; Databricks · Noida, India</p>
+    <p class="copyright">Aditya Ranjan — Data Analyst · SQL, Excel, Power BI, Python, Tableau &amp; Databricks · Noida, India<br>This site uses Google Analytics to count visits and clicks. No names or contact details are collected.</p>
   </div>
 </footer>
 
@@ -1247,5 +1265,35 @@
   })();
 </script>
 
+<script>
+  // Custom GA4 events for the actions that matter on a portfolio site.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    var m;
+    if (/\.pdf/i.test(href) && href.indexOf('Aditya_Ranjan') !== -1 && href.indexOf('github.com') === -1) {
+      gtag('event', 'resume_download', { link_url: href });
+    } else if (href.indexOf('linkedin.com') !== -1) {
+      gtag('event', 'linkedin_click', { link_url: href });
+    } else if (href.indexOf('mailto:') === 0) {
+      gtag('event', 'email_click');
+    } else if (href.indexOf('tel:') === 0) {
+      gtag('event', 'phone_click');
+    } else if (href.indexOf('public.tableau.com') !== -1) {
+      gtag('event', 'dashboard_click', { link_url: href });
+    } else if (href.indexOf('hackerrank.com') !== -1) {
+      gtag('event', 'certificate_click', { link_url: href });
+    } else if ((m = href.match(/github\.com\/beingbrute\/([^\/?#]+)(\/.*)?$/))) {
+      if (m[2]) {
+        gtag('event', 'project_document_click', { project_name: m[1], link_url: href });
+      } else {
+        gtag('event', 'project_click', { project_name: m[1] });
+      }
+    } else if (href.replace(/\/$/, '') === 'https://github.com/beingbrute') {
+      gtag('event', 'github_profile_click');
+    }
+  });
+</script>
 </body>
 </html>
